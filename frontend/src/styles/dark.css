@@ -1,0 +1,15 @@
+:root[data-theme='dark'] {
+  --bg: radial-gradient(circle at top right, #0f172a 0%, #020617 55%, #01040f 100%);
+  --surface: #0f172a;
+  --surface-soft: #162033;
+  --border: #1e293b;
+  --text: #dbe7ff;
+  --heading: #f8fbff;
+  --muted: #94a3b8;
+  --primary: #38bdf8;
+  --primary-strong: #0ea5e9;
+  --success: #2dd4bf;
+  --warning: #fbbf24;
+  --danger: #fb7185;
+}
+
